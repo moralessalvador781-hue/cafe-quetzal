@@ -1,0 +1,12 @@
+# Tienda Café Quetzal (cafe-quetzal.onrender.com)
+services:
+  - type: web
+    runtime: static
+    name: cafe-quetzal
+    repo: https://github.com/moralessalvador781-hue/cafe-quetzal
+    branch: claude/envio-gratis-2kg
+    buildCommand: ls index.html assets/kukulkan-envio-2kg.mp3 assets/ixchel-envio-2kg.mp3
+    staticPublishPath: ./
+    autoDeployTrigger: commit
+    previews:
+      generation: "off"
